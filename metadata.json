@@ -1,0 +1,5 @@
+{
+  "name": "AI Banner Ad Generator",
+  "description": "Generate a suite of high-quality, standard-sized banner ads from a simple product description and URL using AI image generation.",
+  "requestFramePermissions": []
+}
